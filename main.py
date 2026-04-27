@@ -1,5 +1,5 @@
 def main():
-    print("Hello from numpy!")
+    print("Hello from numpy-proj!")
 
 
 if __name__ == "__main__":
